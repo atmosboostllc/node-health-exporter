@@ -28,6 +28,10 @@ Then:
 curl http://127.0.0.1:9101/health
 ```
 
+In server mode the exporter binds to `127.0.0.1` by default, so the
+payload is only reachable from the machine itself. Pass `--host`
+explicitly if you need it on another interface.
+
 ## Example output
 
 ```json
